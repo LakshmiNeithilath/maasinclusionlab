@@ -1,0 +1,6 @@
+{
+  "name": "PassendLeren",
+  "description": "Minimalist Adaptive Teacher Learning & Facilitation App for Dutch primary education (Passend Onderwijs) with GDPR compliance, persona engine, and local semantic search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
